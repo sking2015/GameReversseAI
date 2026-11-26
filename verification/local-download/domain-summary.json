@@ -1,0 +1,28 @@
+{
+  "total": 7,
+  "types": {
+    "javascript": 1,
+    "css": 1,
+    "font": 1,
+    "image": 3,
+    "unknown": 1
+  },
+  "statuses": {
+    "cached": 7
+  },
+  "domains": {
+    "127.0.0.1": {
+      "total": 7,
+      "types": {
+        "javascript": 1,
+        "css": 1,
+        "font": 1,
+        "image": 3,
+        "unknown": 1
+      },
+      "statuses": {
+        "cached": 7
+      }
+    }
+  }
+}

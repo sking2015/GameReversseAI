@@ -1,0 +1,20 @@
+{
+  "total": 10,
+  "types": {
+    "image": 10
+  },
+  "statuses": {
+    "scanned": 10
+  },
+  "domains": {
+    "(local)": {
+      "total": 10,
+      "types": {
+        "image": 10
+      },
+      "statuses": {
+        "scanned": 10
+      }
+    }
+  }
+}

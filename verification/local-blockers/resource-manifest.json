@@ -1,0 +1,445 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-26T09:01:37.541021+00:00",
+  "source": "http://127.0.0.1:49680/blockers.html",
+  "operation": "download",
+  "output_root": "D:\\WorkProject\\GameReversseAI\\verification\\local-blockers",
+  "documents": [
+    {
+      "source": "http://127.0.0.1:49680/blockers.html",
+      "http": {
+        "requested_url": "http://127.0.0.1:49680/blockers.html",
+        "final_url": "http://127.0.0.1:49680/blockers.html",
+        "status_code": 200,
+        "headers": {
+          "server": [
+            "BaseHTTP/0.6 Python/3.10.11"
+          ],
+          "date": [
+            "Thu, 26 Nov 2026 09:01:37 GMT"
+          ],
+          "content-type": [
+            "text/html"
+          ],
+          "content-length": [
+            "310"
+          ]
+        },
+        "content_type": "text/html",
+        "content_length": 310,
+        "redirects": [],
+        "elapsed_ms": 16.0,
+        "error": null,
+        "blocked": false
+      },
+      "status": "analyzed",
+      "base_url": "http://127.0.0.1:49680/blockers.html",
+      "local_path": "blobs/54/54cdce32de20131c962e98220b2957b43f2cf5f0b7975c49bba6a3c41007a793",
+      "size_bytes": 310,
+      "sha256": "54cdce32de20131c962e98220b2957b43f2cf5f0b7975c49bba6a3c41007a793"
+    }
+  ],
+  "issues": [],
+  "resources": [
+    {
+      "id": "83fc01da04e6e4261439daa6c78249b69f5f00fc3388e9317a52fa48ec09daee",
+      "url": "http://127.0.0.1:49680/forbidden",
+      "resource_type": "javascript",
+      "domain": "127.0.0.1",
+      "local_path": null,
+      "size_bytes": null,
+      "sha256": null,
+      "status": "blocked",
+      "reason": "HTTP 403 Forbidden",
+      "references": [
+        {
+          "source": "http://127.0.0.1:49680/blockers.html",
+          "relation": "script.src",
+          "declared_value": "/forbidden",
+          "line": 2,
+          "resource_type": "javascript"
+        }
+      ],
+      "detected_format": null,
+      "features": {},
+      "duplicate_of": null,
+      "http": {
+        "requested_url": "http://127.0.0.1:49680/forbidden",
+        "final_url": "http://127.0.0.1:49680/forbidden",
+        "status_code": 403,
+        "headers": {
+          "server": [
+            "BaseHTTP/0.6 Python/3.10.11"
+          ],
+          "date": [
+            "Thu, 26 Nov 2026 09:01:37 GMT"
+          ],
+          "content-type": [
+            "text/plain"
+          ],
+          "content-length": [
+            "0"
+          ]
+        },
+        "content_type": "text/plain",
+        "content_length": 0,
+        "redirects": [],
+        "elapsed_ms": 47.0,
+        "error": "HTTP 403 Forbidden",
+        "blocked": true
+      }
+    },
+    {
+      "id": "57b2fd73992cd09e8d07832ef9e040c8b2a5711ab4177a09524bf5107e8e0907",
+      "url": "http://127.0.0.1:49680/missing",
+      "resource_type": "javascript",
+      "domain": "127.0.0.1",
+      "local_path": null,
+      "size_bytes": null,
+      "sha256": null,
+      "status": "failed",
+      "reason": "HTTP 404 Not Found",
+      "references": [
+        {
+          "source": "http://127.0.0.1:49680/blockers.html",
+          "relation": "script.src",
+          "declared_value": "/missing",
+          "line": 3,
+          "resource_type": "javascript"
+        }
+      ],
+      "detected_format": null,
+      "features": {},
+      "duplicate_of": null,
+      "http": {
+        "requested_url": "http://127.0.0.1:49680/missing",
+        "final_url": "http://127.0.0.1:49680/missing",
+        "status_code": 404,
+        "headers": {
+          "server": [
+            "BaseHTTP/0.6 Python/3.10.11"
+          ],
+          "date": [
+            "Thu, 26 Nov 2026 09:01:37 GMT"
+          ],
+          "content-type": [
+            "text/plain"
+          ],
+          "content-length": [
+            "0"
+          ]
+        },
+        "content_type": "text/plain",
+        "content_length": 0,
+        "redirects": [],
+        "elapsed_ms": 94.0,
+        "error": "HTTP 404 Not Found",
+        "blocked": false
+      }
+    },
+    {
+      "id": "b67675a70d36ddacd84790bc64a1163fe82da73dcd420fde0b949f6aa88252dc",
+      "url": "http://127.0.0.1:49680/slow",
+      "resource_type": "javascript",
+      "domain": "127.0.0.1",
+      "local_path": null,
+      "size_bytes": null,
+      "sha256": null,
+      "status": "failed",
+      "reason": "timeout: timed out",
+      "references": [
+        {
+          "source": "http://127.0.0.1:49680/blockers.html",
+          "relation": "script.src",
+          "declared_value": "/slow",
+          "line": 4,
+          "resource_type": "javascript"
+        }
+      ],
+      "detected_format": null,
+      "features": {},
+      "duplicate_of": null,
+      "http": {
+        "requested_url": "http://127.0.0.1:49680/slow",
+        "final_url": null,
+        "status_code": null,
+        "headers": {},
+        "content_type": null,
+        "content_length": null,
+        "redirects": [],
+        "elapsed_ms": 234.0,
+        "error": "timeout: timed out",
+        "blocked": false
+      }
+    },
+    {
+      "id": "2e4ee9f2f8ace11550c83b235c5900785298a9513e60058047f6a0e50f449b47",
+      "url": "http://127.0.0.1:49680/scope-redirect",
+      "resource_type": "javascript",
+      "domain": "127.0.0.1",
+      "local_path": null,
+      "size_bytes": null,
+      "sha256": null,
+      "status": "blocked",
+      "reason": "hostname outside allowlist: http://localhost:49680/out-of-scope",
+      "references": [
+        {
+          "source": "http://127.0.0.1:49680/blockers.html",
+          "relation": "script.src",
+          "declared_value": "/scope-redirect",
+          "line": 5,
+          "resource_type": "javascript"
+        }
+      ],
+      "detected_format": null,
+      "features": {},
+      "duplicate_of": null,
+      "http": {
+        "requested_url": "http://127.0.0.1:49680/scope-redirect",
+        "final_url": "http://127.0.0.1:49680/scope-redirect",
+        "status_code": 302,
+        "headers": {
+          "server": [
+            "BaseHTTP/0.6 Python/3.10.11"
+          ],
+          "date": [
+            "Thu, 26 Nov 2026 09:01:37 GMT"
+          ],
+          "content-type": [
+            "text/plain"
+          ],
+          "content-length": [
+            "0"
+          ],
+          "location": [
+            "http://localhost:49680/out-of-scope"
+          ]
+        },
+        "content_type": "text/plain",
+        "content_length": 0,
+        "redirects": [
+          {
+            "url": "http://127.0.0.1:49680/scope-redirect",
+            "status_code": 302,
+            "location": "http://localhost:49680/out-of-scope",
+            "headers": {
+              "server": [
+                "BaseHTTP/0.6 Python/3.10.11"
+              ],
+              "date": [
+                "Thu, 26 Nov 2026 09:01:37 GMT"
+              ],
+              "content-type": [
+                "text/plain"
+              ],
+              "content-length": [
+                "0"
+              ],
+              "location": [
+                "http://localhost:49680/out-of-scope"
+              ]
+            }
+          }
+        ],
+        "elapsed_ms": 140.0,
+        "error": "hostname outside allowlist: http://localhost:49680/out-of-scope",
+        "blocked": true
+      }
+    },
+    {
+      "id": "a7059175f48d268d1d537e545f82370403d144ddce1842884ba729efa7a36dab",
+      "url": "http://127.0.0.1:49680/truncated",
+      "resource_type": "javascript",
+      "domain": "127.0.0.1",
+      "local_path": null,
+      "size_bytes": null,
+      "sha256": null,
+      "status": "failed",
+      "reason": "peer closed connection without sending complete message body (received 19 bytes, expected 39)",
+      "references": [
+        {
+          "source": "http://127.0.0.1:49680/blockers.html",
+          "relation": "script.src",
+          "declared_value": "/truncated",
+          "line": 6,
+          "resource_type": "javascript"
+        }
+      ],
+      "detected_format": null,
+      "features": {},
+      "duplicate_of": null,
+      "http": {
+        "requested_url": "http://127.0.0.1:49680/truncated",
+        "final_url": "http://127.0.0.1:49680/truncated",
+        "status_code": 200,
+        "headers": {
+          "server": [
+            "BaseHTTP/0.6 Python/3.10.11"
+          ],
+          "date": [
+            "Thu, 26 Nov 2026 09:01:37 GMT"
+          ],
+          "content-type": [
+            "application/javascript"
+          ],
+          "content-length": [
+            "39"
+          ]
+        },
+        "content_type": "application/javascript",
+        "content_length": 39,
+        "redirects": [],
+        "elapsed_ms": 140.0,
+        "error": "peer closed connection without sending complete message body (received 19 bytes, expected 39)",
+        "blocked": false
+      }
+    },
+    {
+      "id": "ae60e335e37a185606b2ed80354530e2603d4af75537292709be7da8794ae0b0",
+      "url": "http://127.0.0.1:49680/verification",
+      "resource_type": "iframe",
+      "domain": "127.0.0.1",
+      "local_path": null,
+      "size_bytes": null,
+      "sha256": null,
+      "status": "blocked",
+      "reason": "access or verification page detected",
+      "references": [
+        {
+          "source": "http://127.0.0.1:49680/blockers.html",
+          "relation": "iframe.src",
+          "declared_value": "/verification",
+          "line": 7,
+          "resource_type": "iframe"
+        }
+      ],
+      "detected_format": null,
+      "features": {},
+      "duplicate_of": null,
+      "http": {
+        "requested_url": "http://127.0.0.1:49680/verification",
+        "final_url": "http://127.0.0.1:49680/verification",
+        "status_code": 200,
+        "headers": {
+          "server": [
+            "BaseHTTP/0.6 Python/3.10.11"
+          ],
+          "date": [
+            "Thu, 26 Nov 2026 09:01:37 GMT"
+          ],
+          "content-type": [
+            "text/html"
+          ],
+          "content-length": [
+            "52"
+          ]
+        },
+        "content_type": "text/html",
+        "content_length": 52,
+        "redirects": [],
+        "elapsed_ms": 79.0,
+        "error": "access or verification page detected",
+        "blocked": true
+      }
+    },
+    {
+      "id": "cbe6406510b3e2d49370d777db591f1307117801c7711884666aa8676bccfe03",
+      "url": "http://127.0.0.1:49680/challenge-header",
+      "resource_type": "javascript",
+      "domain": "127.0.0.1",
+      "local_path": null,
+      "size_bytes": null,
+      "sha256": null,
+      "status": "blocked",
+      "reason": "verification challenge indicated by response headers",
+      "references": [
+        {
+          "source": "http://127.0.0.1:49680/blockers.html",
+          "relation": "script.src",
+          "declared_value": "/challenge-header",
+          "line": 8,
+          "resource_type": "javascript"
+        }
+      ],
+      "detected_format": null,
+      "features": {},
+      "duplicate_of": null,
+      "http": {
+        "requested_url": "http://127.0.0.1:49680/challenge-header",
+        "final_url": "http://127.0.0.1:49680/challenge-header",
+        "status_code": 503,
+        "headers": {
+          "server": [
+            "BaseHTTP/0.6 Python/3.10.11"
+          ],
+          "date": [
+            "Thu, 26 Nov 2026 09:01:37 GMT"
+          ],
+          "content-type": [
+            "text/plain"
+          ],
+          "content-length": [
+            "0"
+          ],
+          "cf-mitigated": [
+            "challenge"
+          ]
+        },
+        "content_type": "text/plain",
+        "content_length": 0,
+        "redirects": [],
+        "elapsed_ms": 78.0,
+        "error": "verification challenge indicated by response headers",
+        "blocked": true
+      }
+    },
+    {
+      "id": "6ded455db308a7f23a712cc08610370aac32d40134fc7a8bddd73b6ae2383f55",
+      "url": "http://127.0.0.1:49680/unexpected-html",
+      "resource_type": "javascript",
+      "domain": "127.0.0.1",
+      "local_path": null,
+      "size_bytes": null,
+      "sha256": null,
+      "status": "blocked",
+      "reason": "unexpected HTML for a static asset",
+      "references": [
+        {
+          "source": "http://127.0.0.1:49680/blockers.html",
+          "relation": "script.src",
+          "declared_value": "/unexpected-html",
+          "line": 9,
+          "resource_type": "javascript"
+        }
+      ],
+      "detected_format": null,
+      "features": {},
+      "duplicate_of": null,
+      "http": {
+        "requested_url": "http://127.0.0.1:49680/unexpected-html",
+        "final_url": "http://127.0.0.1:49680/unexpected-html",
+        "status_code": 200,
+        "headers": {
+          "server": [
+            "BaseHTTP/0.6 Python/3.10.11"
+          ],
+          "date": [
+            "Thu, 26 Nov 2026 09:01:37 GMT"
+          ],
+          "content-type": [
+            "application/octet-stream"
+          ],
+          "content-length": [
+            "44"
+          ]
+        },
+        "content_type": "application/octet-stream",
+        "content_length": 44,
+        "redirects": [],
+        "elapsed_ms": 125.0,
+        "error": "unexpected HTML for a static asset",
+        "blocked": true
+      }
+    }
+  ]
+}

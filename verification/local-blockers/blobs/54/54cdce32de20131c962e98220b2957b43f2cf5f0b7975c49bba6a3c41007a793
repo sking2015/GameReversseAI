@@ -1,0 +1,9 @@
+<!doctype html>
+<script src="/forbidden"></script>
+<script src="/missing"></script>
+<script src="/slow"></script>
+<script src="/scope-redirect"></script>
+<script src="/truncated"></script>
+<iframe src="/verification"></iframe>
+<script src="/challenge-header"></script>
+<script src="/unexpected-html"></script>

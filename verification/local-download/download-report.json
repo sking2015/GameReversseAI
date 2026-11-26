@@ -1,0 +1,483 @@
+{
+  "executed": true,
+  "total": 7,
+  "statuses": {
+    "cached": 7
+  },
+  "jobs": [
+    {
+      "id": "69e03a1b3e1fcd8ae04e5c0b106d2e66c4b1d73604a4d42449ba873a3483c9ae",
+      "url": "http://127.0.0.1:49680/site/assets/app.js",
+      "resource_type": "javascript",
+      "domain": "127.0.0.1",
+      "local_path": "blobs/86/8691f74ea796569734dafffbbcb79088362b52c3cef154aa0d8f32696d2d4737",
+      "size_bytes": 19,
+      "sha256": "8691f74ea796569734dafffbbcb79088362b52c3cef154aa0d8f32696d2d4737",
+      "status": "cached",
+      "reason": null,
+      "references": [
+        {
+          "source": "http://127.0.0.1:49680/go",
+          "relation": "script.src",
+          "declared_value": "assets/app.js",
+          "line": 4,
+          "resource_type": "javascript"
+        }
+      ],
+      "detected_format": "javascript",
+      "features": {
+        "extension": ".js",
+        "head_hex": "636f6e737420616e73776572203d2034323b0a",
+        "sample_bytes": 19,
+        "extension_mime": "application/javascript",
+        "method": "content",
+        "detected_type": "javascript"
+      },
+      "duplicate_of": null,
+      "http": {
+        "requested_url": "http://127.0.0.1:49680/site/assets/app.js",
+        "final_url": "http://127.0.0.1:49680/site/assets/app.js",
+        "status_code": 200,
+        "headers": {
+          "server": [
+            "BaseHTTP/0.6 Python/3.10.11"
+          ],
+          "date": [
+            "Thu, 26 Nov 2026 09:01:35 GMT"
+          ],
+          "content-type": [
+            "application/javascript"
+          ],
+          "content-length": [
+            "39"
+          ],
+          "content-encoding": [
+            "gzip"
+          ]
+        },
+        "content_type": "application/javascript",
+        "content_length": 39,
+        "redirects": [],
+        "elapsed_ms": 16.0,
+        "error": null,
+        "blocked": false
+      }
+    },
+    {
+      "id": "06f8a67e6f3bd9720a42a40a7ece355aefda9f54730fe1b15bcd6cac28257c4f",
+      "url": "http://127.0.0.1:49680/site/assets/theme.css",
+      "resource_type": "css",
+      "domain": "127.0.0.1",
+      "local_path": "blobs/93/9355ba2a91ece01fae54da8fa78e62daada8f568320fb68e391cbe7fb4bc0b01",
+      "size_bytes": 21,
+      "sha256": "9355ba2a91ece01fae54da8fa78e62daada8f568320fb68e391cbe7fb4bc0b01",
+      "status": "cached",
+      "reason": null,
+      "references": [
+        {
+          "source": "http://127.0.0.1:49680/go",
+          "relation": "link.href[stylesheet]",
+          "declared_value": "assets/theme.css",
+          "line": 5,
+          "resource_type": "css"
+        }
+      ],
+      "detected_format": "css",
+      "features": {
+        "extension": ".css",
+        "head_hex": "626f6479207b20636f6c6f723a206e6176793b207d",
+        "sample_bytes": 21,
+        "extension_mime": "text/css",
+        "method": "extension",
+        "detected_type": "css"
+      },
+      "duplicate_of": null,
+      "http": {
+        "requested_url": "http://127.0.0.1:49680/site/assets/theme.css",
+        "final_url": "http://127.0.0.1:49680/site/assets/theme.css",
+        "status_code": 200,
+        "headers": {
+          "server": [
+            "BaseHTTP/0.6 Python/3.10.11"
+          ],
+          "date": [
+            "Thu, 26 Nov 2026 09:01:35 GMT"
+          ],
+          "content-type": [
+            "text/css"
+          ],
+          "content-length": [
+            "21"
+          ]
+        },
+        "content_type": "text/css",
+        "content_length": 21,
+        "redirects": [],
+        "elapsed_ms": 78.0,
+        "error": null,
+        "blocked": false
+      }
+    },
+    {
+      "id": "aab161e90be8c4ff146fc80d7f779c9efb55008494ae6fc6480e0cc9d1b8150c",
+      "url": "http://127.0.0.1:49680/site/assets/type.woff2",
+      "resource_type": "font",
+      "domain": "127.0.0.1",
+      "local_path": "blobs/e6/e6c159ea0c0482a2226fe74a5da0f20ff8060d51ef40a5f543ceabf9297dbb80",
+      "size_bytes": 52,
+      "sha256": "e6c159ea0c0482a2226fe74a5da0f20ff8060d51ef40a5f543ceabf9297dbb80",
+      "status": "cached",
+      "reason": null,
+      "references": [
+        {
+          "source": "http://127.0.0.1:49680/go",
+          "relation": "link.href[preload]",
+          "declared_value": "assets/type.woff2",
+          "line": 6,
+          "resource_type": "font"
+        }
+      ],
+      "detected_format": "woff2",
+      "features": {
+        "extension": ".woff2",
+        "head_hex": "774f463200000000000000000000000000000000000000000000000000000000",
+        "sample_bytes": 52,
+        "extension_mime": null,
+        "method": "signature",
+        "detected_type": "font"
+      },
+      "duplicate_of": null,
+      "http": {
+        "requested_url": "http://127.0.0.1:49680/site/assets/type.woff2",
+        "final_url": "http://127.0.0.1:49680/site/assets/type.woff2",
+        "status_code": 200,
+        "headers": {
+          "server": [
+            "BaseHTTP/0.6 Python/3.10.11"
+          ],
+          "date": [
+            "Thu, 26 Nov 2026 09:01:35 GMT"
+          ],
+          "content-type": [
+            "font/woff2"
+          ],
+          "content-length": [
+            "52"
+          ]
+        },
+        "content_type": "font/woff2",
+        "content_length": 52,
+        "redirects": [],
+        "elapsed_ms": 125.0,
+        "error": null,
+        "blocked": false
+      }
+    },
+    {
+      "id": "7aad8645027a530836753b4d9c66a204336a0f23405b95f0e9841f7a01661188",
+      "url": "http://127.0.0.1:49680/site/assets/pixel.png",
+      "resource_type": "image",
+      "domain": "127.0.0.1",
+      "local_path": "blobs/02/02ed3c6c462e2320014c77f32ba471e6c1db29829ed3efe0ffdf59cd17050dcb",
+      "size_bytes": 68,
+      "sha256": "02ed3c6c462e2320014c77f32ba471e6c1db29829ed3efe0ffdf59cd17050dcb",
+      "status": "cached",
+      "reason": null,
+      "references": [
+        {
+          "source": "http://127.0.0.1:49680/go",
+          "relation": "img.src",
+          "declared_value": "assets/pixel.png",
+          "line": 9,
+          "resource_type": "image"
+        }
+      ],
+      "detected_format": "png",
+      "features": {
+        "extension": ".png",
+        "head_hex": "89504e470d0a1a0a0000000d4948445200000001000000010804000000b51c0c",
+        "sample_bytes": 68,
+        "extension_mime": "image/png",
+        "method": "signature",
+        "detected_type": "image"
+      },
+      "duplicate_of": null,
+      "http": {
+        "requested_url": "http://127.0.0.1:49680/site/assets/pixel.png",
+        "final_url": "http://127.0.0.1:49680/site/assets/pixel.png",
+        "status_code": 200,
+        "headers": {
+          "server": [
+            "BaseHTTP/0.6 Python/3.10.11"
+          ],
+          "date": [
+            "Thu, 26 Nov 2026 09:01:35 GMT"
+          ],
+          "content-type": [
+            "image/png"
+          ],
+          "content-length": [
+            "68"
+          ]
+        },
+        "content_type": "image/png",
+        "content_length": 68,
+        "redirects": [],
+        "elapsed_ms": 94.0,
+        "error": null,
+        "blocked": false
+      }
+    },
+    {
+      "id": "63e30ab0dfa28288df771ae4d01c2736a11c8d634a5ce7f8aafdc489a7fc3189",
+      "url": "http://127.0.0.1:49680/site/assets/mirror.png",
+      "resource_type": "image",
+      "domain": "127.0.0.1",
+      "local_path": "blobs/02/02ed3c6c462e2320014c77f32ba471e6c1db29829ed3efe0ffdf59cd17050dcb",
+      "size_bytes": 68,
+      "sha256": "02ed3c6c462e2320014c77f32ba471e6c1db29829ed3efe0ffdf59cd17050dcb",
+      "status": "cached",
+      "reason": null,
+      "references": [
+        {
+          "source": "http://127.0.0.1:49680/go",
+          "relation": "img.srcset",
+          "declared_value": "assets/mirror.png",
+          "line": 9,
+          "resource_type": "image"
+        }
+      ],
+      "detected_format": "png",
+      "features": {
+        "extension": ".png",
+        "head_hex": "89504e470d0a1a0a0000000d4948445200000001000000010804000000b51c0c",
+        "sample_bytes": 68,
+        "extension_mime": "image/png",
+        "method": "signature",
+        "detected_type": "image"
+      },
+      "duplicate_of": "7aad8645027a530836753b4d9c66a204336a0f23405b95f0e9841f7a01661188",
+      "http": {
+        "requested_url": "http://127.0.0.1:49680/site/assets/mirror.png",
+        "final_url": "http://127.0.0.1:49680/site/assets/mirror.png",
+        "status_code": 200,
+        "headers": {
+          "server": [
+            "BaseHTTP/0.6 Python/3.10.11"
+          ],
+          "date": [
+            "Thu, 26 Nov 2026 09:01:35 GMT"
+          ],
+          "content-type": [
+            "image/png"
+          ],
+          "content-length": [
+            "68"
+          ]
+        },
+        "content_type": "image/png",
+        "content_length": 68,
+        "redirects": [],
+        "elapsed_ms": 141.0,
+        "error": null,
+        "blocked": false
+      }
+    },
+    {
+      "id": "eafd81b88c4d17ce4d6b4fd93b5e10dea5cf7bcfa90d1c6fcc120c8fe2c26263",
+      "url": "http://127.0.0.1:49680/site/assets/redirect.png",
+      "resource_type": "image",
+      "domain": "127.0.0.1",
+      "local_path": "blobs/02/02ed3c6c462e2320014c77f32ba471e6c1db29829ed3efe0ffdf59cd17050dcb",
+      "size_bytes": 68,
+      "sha256": "02ed3c6c462e2320014c77f32ba471e6c1db29829ed3efe0ffdf59cd17050dcb",
+      "status": "cached",
+      "reason": null,
+      "references": [
+        {
+          "source": "http://127.0.0.1:49680/go",
+          "relation": "img.src",
+          "declared_value": "assets/redirect.png",
+          "line": 10,
+          "resource_type": "image"
+        }
+      ],
+      "detected_format": "png",
+      "features": {
+        "extension": ".png",
+        "head_hex": "89504e470d0a1a0a0000000d4948445200000001000000010804000000b51c0c",
+        "sample_bytes": 68,
+        "extension_mime": "image/png",
+        "method": "signature",
+        "detected_type": "image"
+      },
+      "duplicate_of": "7aad8645027a530836753b4d9c66a204336a0f23405b95f0e9841f7a01661188",
+      "http": {
+        "requested_url": "http://127.0.0.1:49680/site/assets/redirect.png",
+        "final_url": "http://127.0.0.1:49680/site/assets/pixel.png",
+        "status_code": 200,
+        "headers": {
+          "server": [
+            "BaseHTTP/0.6 Python/3.10.11"
+          ],
+          "date": [
+            "Thu, 26 Nov 2026 09:01:35 GMT"
+          ],
+          "content-type": [
+            "image/png"
+          ],
+          "content-length": [
+            "68"
+          ]
+        },
+        "content_type": "image/png",
+        "content_length": 68,
+        "redirects": [
+          {
+            "url": "http://127.0.0.1:49680/site/assets/redirect.png",
+            "status_code": 307,
+            "location": "pixel.png",
+            "headers": {
+              "server": [
+                "BaseHTTP/0.6 Python/3.10.11"
+              ],
+              "date": [
+                "Thu, 26 Nov 2026 09:01:35 GMT"
+              ],
+              "content-type": [
+                "text/plain"
+              ],
+              "content-length": [
+                "0"
+              ],
+              "location": [
+                "pixel.png"
+              ]
+            }
+          }
+        ],
+        "elapsed_ms": 234.0,
+        "error": null,
+        "blocked": false
+      }
+    },
+    {
+      "id": "7d89990c58359c1fc01c1ac47ae4b59a3edadb72f3c486c1e3a70185cc805419",
+      "url": "http://127.0.0.1:49680/site/assets/unknown",
+      "resource_type": "unknown",
+      "domain": "127.0.0.1",
+      "local_path": "blobs/7d/7d473ca05f561cd6727fac18509e038944bf6223b7be84bea82f9906541ce709",
+      "size_bytes": 12,
+      "sha256": "7d473ca05f561cd6727fac18509e038944bf6223b7be84bea82f9906541ce709",
+      "status": "cached",
+      "reason": null,
+      "references": [
+        {
+          "source": "http://127.0.0.1:49680/go",
+          "relation": "a.href[download]",
+          "declared_value": "assets/unknown",
+          "line": 11,
+          "resource_type": "other"
+        }
+      ],
+      "detected_format": "binary",
+      "features": {
+        "extension": "",
+        "head_hex": "98ab0001a166697874757265",
+        "sample_bytes": 12,
+        "extension_mime": null,
+        "method": "unidentified",
+        "detected_type": "unknown"
+      },
+      "duplicate_of": null,
+      "http": {
+        "requested_url": "http://127.0.0.1:49680/site/assets/unknown",
+        "final_url": "http://127.0.0.1:49680/site/assets/unknown",
+        "status_code": 200,
+        "headers": {
+          "server": [
+            "BaseHTTP/0.6 Python/3.10.11"
+          ],
+          "date": [
+            "Thu, 26 Nov 2026 09:01:35 GMT"
+          ],
+          "content-type": [
+            "application/octet-stream"
+          ],
+          "content-length": [
+            "12"
+          ]
+        },
+        "content_type": "application/octet-stream",
+        "content_length": 12,
+        "redirects": [],
+        "elapsed_ms": 141.0,
+        "error": null,
+        "blocked": false
+      }
+    }
+  ],
+  "documents": [
+    {
+      "source": "http://127.0.0.1:49680/go",
+      "http": {
+        "requested_url": "http://127.0.0.1:49680/go",
+        "final_url": "http://127.0.0.1:49680/site/index.html",
+        "status_code": 200,
+        "headers": {
+          "server": [
+            "BaseHTTP/0.6 Python/3.10.11"
+          ],
+          "date": [
+            "Thu, 26 Nov 2026 09:01:36 GMT"
+          ],
+          "content-type": [
+            "text/html; charset=utf-8"
+          ],
+          "content-length": [
+            "359"
+          ],
+          "x-example": [
+            "first",
+            "second"
+          ]
+        },
+        "content_type": "text/html; charset=utf-8",
+        "content_length": 359,
+        "redirects": [
+          {
+            "url": "http://127.0.0.1:49680/go",
+            "status_code": 302,
+            "location": "/site/index.html",
+            "headers": {
+              "server": [
+                "BaseHTTP/0.6 Python/3.10.11"
+              ],
+              "date": [
+                "Thu, 26 Nov 2026 09:01:36 GMT"
+              ],
+              "content-type": [
+                "text/plain"
+              ],
+              "content-length": [
+                "0"
+              ],
+              "location": [
+                "/site/index.html"
+              ]
+            }
+          }
+        ],
+        "elapsed_ms": 62.0,
+        "error": null,
+        "blocked": false
+      },
+      "status": "analyzed",
+      "base_url": "http://127.0.0.1:49680/site/index.html",
+      "local_path": "blobs/e8/e8b3fd31702c979a55ca04a2db01007b32f31344e29a70a632325baa37874342",
+      "size_bytes": 359,
+      "sha256": "e8b3fd31702c979a55ca04a2db01007b32f31344e29a70a632325baa37874342"
+    }
+  ],
+  "issues": []
+}

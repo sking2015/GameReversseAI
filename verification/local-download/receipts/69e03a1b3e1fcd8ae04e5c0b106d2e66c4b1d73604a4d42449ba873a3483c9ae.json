@@ -1,0 +1,32 @@
+{
+  "sha256": "8691f74ea796569734dafffbbcb79088362b52c3cef154aa0d8f32696d2d4737",
+  "size_bytes": 19,
+  "http": {
+    "requested_url": "http://127.0.0.1:49680/site/assets/app.js",
+    "final_url": "http://127.0.0.1:49680/site/assets/app.js",
+    "status_code": 200,
+    "headers": {
+      "server": [
+        "BaseHTTP/0.6 Python/3.10.11"
+      ],
+      "date": [
+        "Thu, 26 Nov 2026 09:01:35 GMT"
+      ],
+      "content-type": [
+        "application/javascript"
+      ],
+      "content-length": [
+        "39"
+      ],
+      "content-encoding": [
+        "gzip"
+      ]
+    },
+    "content_type": "application/javascript",
+    "content_length": 39,
+    "redirects": [],
+    "elapsed_ms": 16.0,
+    "error": null,
+    "blocked": false
+  }
+}

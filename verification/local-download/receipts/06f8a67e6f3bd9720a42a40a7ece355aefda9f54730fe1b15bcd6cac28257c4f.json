@@ -1,0 +1,29 @@
+{
+  "sha256": "9355ba2a91ece01fae54da8fa78e62daada8f568320fb68e391cbe7fb4bc0b01",
+  "size_bytes": 21,
+  "http": {
+    "requested_url": "http://127.0.0.1:49680/site/assets/theme.css",
+    "final_url": "http://127.0.0.1:49680/site/assets/theme.css",
+    "status_code": 200,
+    "headers": {
+      "server": [
+        "BaseHTTP/0.6 Python/3.10.11"
+      ],
+      "date": [
+        "Thu, 26 Nov 2026 09:01:35 GMT"
+      ],
+      "content-type": [
+        "text/css"
+      ],
+      "content-length": [
+        "21"
+      ]
+    },
+    "content_type": "text/css",
+    "content_length": 21,
+    "redirects": [],
+    "elapsed_ms": 78.0,
+    "error": null,
+    "blocked": false
+  }
+}

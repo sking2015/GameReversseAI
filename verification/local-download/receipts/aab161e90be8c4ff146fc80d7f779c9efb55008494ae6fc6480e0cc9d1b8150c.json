@@ -1,0 +1,29 @@
+{
+  "sha256": "e6c159ea0c0482a2226fe74a5da0f20ff8060d51ef40a5f543ceabf9297dbb80",
+  "size_bytes": 52,
+  "http": {
+    "requested_url": "http://127.0.0.1:49680/site/assets/type.woff2",
+    "final_url": "http://127.0.0.1:49680/site/assets/type.woff2",
+    "status_code": 200,
+    "headers": {
+      "server": [
+        "BaseHTTP/0.6 Python/3.10.11"
+      ],
+      "date": [
+        "Thu, 26 Nov 2026 09:01:35 GMT"
+      ],
+      "content-type": [
+        "font/woff2"
+      ],
+      "content-length": [
+        "52"
+      ]
+    },
+    "content_type": "font/woff2",
+    "content_length": 52,
+    "redirects": [],
+    "elapsed_ms": 125.0,
+    "error": null,
+    "blocked": false
+  }
+}

@@ -1,0 +1,2 @@
+)]}'
+{"response":{"server":"prod","protocol":"4.0","daystart":{"elapsed_seconds":5663,"elapsed_days":7269},"apps":[{"appid":"{cd7cc169-013a-4c79-94bc-cf5c8d78cccf}","cohort":"1:3g5f:","status":"ok","cohortname":"Auto","ping":{"status":"ok"},"updatecheck":{"status":"noupdate","info":"disabled by client"}}]}}

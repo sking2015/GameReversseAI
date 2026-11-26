@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-26T09:01:39.068577+00:00",
+  "source": "D:\\WorkProject\\GameReversseAI\\evidence\\screenshots",
+  "operation": "scan",
+  "output_root": "D:\\WorkProject\\GameReversseAI\\verification\\screenshot-scan",
+  "documents": [],
+  "issues": [],
+  "resources": [
+    {
+      "id": "74ace4e68fee7977acf30bc6ea9c23b43d844b668063ebd49d92b591f0fa9d6c",
+      "url": null,
+      "resource_type": "image",
+      "domain": null,
+      "local_path": "D:\\WorkProject\\GameReversseAI\\evidence\\screenshots\\frame_000.png",
+      "size_bytes": 2174218,
+      "sha256": "1b8489830ffc14b2663b1adeb599913622c0156be887b63bd818856c33b4ea23",
+      "status": "scanned",
+      "reason": null,
+      "references": [
+        {
+          "source": "D:\\WorkProject\\GameReversseAI\\evidence\\screenshots",
+          "relation": "directory.contains",
+          "declared_value": "frame_000.png",
+          "line": null,
+          "resource_type": null
+        }
+      ],
+      "detected_format": "png",
+      "features": {
+        "extension": ".png",
+        "head_hex": "89504e470d0a1a0a0000000d4948445200000a000000064008020000003ace8c",
+        "sample_bytes": 65536,
+        "extension_mime": "image/png",
+        "method": "signature"
+      },
+      "duplicate_of": null,
+      "http": null
+    },
+    {
+      "id": "4470e011022d85e8ef1211a49da66c15ac9a1d1640c3226fdf12e9c8a7894bb5",
+      "url": null,
+      "resource_type": "image",
+      "domain": null,
+      "local_path": "D:\\WorkProject\\GameReversseAI\\evidence\\screenshots\\frame_001.png",
+      "size_bytes": 2234408,
+      "sha256": "cb47e8d7d0902d3819bfd50692f539a9ba41a1611a39c3cc98851b7c743ec8ad",
+      "status": "scanned",
+      "reason": null,
+      "references": [
+        {
+          "source": "D:\\WorkProject\\GameReversseAI\\evidence\\screenshots",
+          "relation": "directory.contains",
+          "declared_value": "frame_001.png",
+          "line": null,
+          "resource_type": null
+        }
+      ],
+      "detected_format": "png",
+      "features": {
+        "extension": ".png",
+        "head_hex": "89504e470d0a1a0a0000000d4948445200000a000000064008020000003ace8c",
+        "sample_bytes": 65536,
+        "extension_mime": "image/png",
+        "method": "signature"
+      },
+      "duplicate_of": null,
+      "http": null
+    },
+    {
+      "id": "fcb887b57c7829b42ca67928a2c78bfd4cd8b9235e659604cce6ff993c7ef858",
+      "url": null,
+      "resource_type": "image",
+      "domain": null,
+      "local_path": "D:\\WorkProject\\GameReversseAI\\evidence\\screenshots\\frame_002.png",
+      "size_bytes": 2243696,
+      "sha256": "ca8d28fab0835c0aabe2db49beb5d604318db08e5db51dee8dd1e5e53c31f7c0",
+      "status": "scanned",
+      "reason": null,
+      "references": [
+        {
+          "source": "D:\\WorkProject\\GameReversseAI\\evidence\\screenshots",
+          "relation": "directory.contains",
+          "declared_value": "frame_002.png",
+          "line": null,
+          "resource_type": null
+        }
+      ],
+      "detected_format": "png",
+      "features": {
+        "extension": ".png",
+        "head_hex": "89504e470d0a1a0a0000000d4948445200000a000000064008020000003ace8c",
+        "sample_bytes": 65536,
+        "extension_mime": "image/png",
+        "method": "signature"
+      },
+      "duplicate_of": null,
+      "http": null
+    },
+    {
+      "id": "efc36fb3304cdf0ec618fd956bc09c6d5eeecf4fee7a4eeac8d9187921adca40",
+      "url": null,
+      "resource_type": "image",
+      "domain": null,
+      "local_path": "D:\\WorkProject\\GameReversseAI\\evidence\\screenshots\\frame_003.png",
+      "size_bytes": 2243746,
+      "sha256": "ee13a6bd2508b8bf7eff8758b379aa124aa0bfca7c15b57fce57c85d76dd84ac",
+      "status": "scanned",
+      "reason": null,
+      "references": [
+        {
+          "source": "D:\\WorkProject\\GameReversseAI\\evidence\\screenshots",
+          "relation": "directory.contains",
+          "declared_value": "frame_003.png",
+          "line": null,
+          "resource_type": null
+        }
+      ],
+      "detected_format": "png",
+      "features": {
+        "extension": ".png",
+        "head_hex": "89504e470d0a1a0a0000000d4948445200000a000000064008020000003ace8c",
+        "sample_bytes": 65536,
+        "extension_mime": "image/png",
+        "method": "signature"
+      },
+      "duplicate_of": null,
+      "http": null
+    },
+    {
+      "id": "0baf956db55f2ec8154d3f7c148baa7183672557cac13fd4fc00907fc1369817",
+      "url": null,
+      "resource_type": "image",
+      "domain": null,
+      "local_path": "D:\\WorkProject\\GameReversseAI\\evidence\\screenshots\\frame_004.png",
+      "size_bytes": 2268368,
+      "sha256": "6cca36b394d6be0bf9e7ead921e0224c9b03e57fdb2e6e3309cdb205496d15ee",
+      "status": "scanned",
+      "reason": null,
+      "references": [
+        {
+          "source": "D:\\WorkProject\\GameReversseAI\\evidence\\screenshots",
+          "relation": "directory.contains",
+          "declared_value": "frame_004.png",
+          "line": null,
+          "resource_type": null
+        }
+      ],
+      "detected_format": "png",
+      "features": {
+        "extension": ".png",
+        "head_hex": "89504e470d0a1a0a0000000d4948445200000a000000064008020000003ace8c",
+        "sample_bytes": 65536,
+        "extension_mime": "image/png",
+        "method": "signature"
+      },
+      "duplicate_of": null,
+      "http": null
+    },
+    {
+      "id": "a1b7d9d9b415e3c483f1bf38f6c3ad225e6efcf19d96ccd81b7e9b840f41c6c9",
+      "url": null,
+      "resource_type": "image",
+      "domain": null,
+      "local_path": "D:\\WorkProject\\GameReversseAI\\evidence\\screenshots\\frame_005.png",
+      "size_bytes": 2254999,
+      "sha256": "dea7959e4d636406fa8ec66ddc4a98fd6c3ed02473f0b2b2ba2b73ae0169a403",
+      "status": "scanned",
+      "reason": null,
+      "references": [
+        {
+          "source": "D:\\WorkProject\\GameReversseAI\\evidence\\screenshots",
+          "relation": "directory.contains",
+          "declared_value": "frame_005.png",
+          "line": null,
+          "resource_type": null
+        }
+      ],
+      "detected_format": "png",
+      "features": {
+        "extension": ".png",
+        "head_hex": "89504e470d0a1a0a0000000d4948445200000a000000064008020000003ace8c",
+        "sample_bytes": 65536,
+        "extension_mime": "image/png",
+        "method": "signature"
+      },
+      "duplicate_of": null,
+      "http": null
+    },
+    {
+      "id": "01d5dfdef1691adbf29c8060e936f48985549eceb85f967cdf0c68761248026a",
+      "url": null,
+      "resource_type": "image",
+      "domain": null,
+      "local_path": "D:\\WorkProject\\GameReversseAI\\evidence\\screenshots\\frame_006.png",
+      "size_bytes": 2262383,
+      "sha256": "f478022cb8358e82ebc684bd9a6d556947a3dedc041aeed5e56235d32e8d2331",
+      "status": "scanned",
+      "reason": null,
+      "references": [
+        {
+          "source": "D:\\WorkProject\\GameReversseAI\\evidence\\screenshots",
+          "relation": "directory.contains",
+          "declared_value": "frame_006.png",
+          "line": null,
+          "resource_type": null
+        }
+      ],
+      "detected_format": "png",
+      "features": {
+        "extension": ".png",
+        "head_hex": "89504e470d0a1a0a0000000d4948445200000a000000064008020000003ace8c",
+        "sample_bytes": 65536,
+        "extension_mime": "image/png",
+        "method": "signature"
+      },
+      "duplicate_of": null,
+      "http": null
+    },
+    {
+      "id": "72c524b3d2325a1ab1b16210d67029775189e1dde2c2677f72713528acbc64c7",
+      "url": null,
+      "resource_type": "image",
+      "domain": null,
+      "local_path": "D:\\WorkProject\\GameReversseAI\\evidence\\screenshots\\frame_007.png",
+      "size_bytes": 2268965,
+      "sha256": "55de8a6ac2a35da229c5f66fc0ba35bef83b4c86dc56cf0b939ec857204c5cbd",
+      "status": "scanned",
+      "reason": null,
+      "references": [
+        {
+          "source": "D:\\WorkProject\\GameReversseAI\\evidence\\screenshots",
+          "relation": "directory.contains",
+          "declared_value": "frame_007.png",
+          "line": null,
+          "resource_type": null
+        }
+      ],
+      "detected_format": "png",
+      "features": {
+        "extension": ".png",
+        "head_hex": "89504e470d0a1a0a0000000d4948445200000a000000064008020000003ace8c",
+        "sample_bytes": 65536,
+        "extension_mime": "image/png",
+        "method": "signature"
+      },
+      "duplicate_of": null,
+      "http": null
+    },
+    {
+      "id": "b190073aa7e65f9ecc9a3dee49d2238f8d778875c77b3fb28438baa66a9675dc",
+      "url": null,
+      "resource_type": "image",
+      "domain": null,
+      "local_path": "D:\\WorkProject\\GameReversseAI\\evidence\\screenshots\\frame_008.png",
+      "size_bytes": 2267542,
+      "sha256": "a8bc05abcaffd443a6a1b66821714078d8f562887145be8d154b3b41415ffcca",
+      "status": "scanned",
+      "reason": null,
+      "references": [
+        {
+          "source": "D:\\WorkProject\\GameReversseAI\\evidence\\screenshots",
+          "relation": "directory.contains",
+          "declared_value": "frame_008.png",
+          "line": null,
+          "resource_type": null
+        }
+      ],
+      "detected_format": "png",
+      "features": {
+        "extension": ".png",
+        "head_hex": "89504e470d0a1a0a0000000d4948445200000a000000064008020000003ace8c",
+        "sample_bytes": 65536,
+        "extension_mime": "image/png",
+        "method": "signature"
+      },
+      "duplicate_of": null,
+      "http": null
+    },
+    {
+      "id": "703c0fde240cc325eeae1c9d84c77e657d4c0a1c7954c746d776e6e92b476975",
+      "url": null,
+      "resource_type": "image",
+      "domain": null,
+      "local_path": "D:\\WorkProject\\GameReversseAI\\evidence\\screenshots\\frame_009.png",
+      "size_bytes": 2268962,
+      "sha256": "05668d4af2d88d1330e807fdca52fed21d2264c4895387bb253ef81a1ae03e41",
+      "status": "scanned",
+      "reason": null,
+      "references": [
+        {
+          "source": "D:\\WorkProject\\GameReversseAI\\evidence\\screenshots",
+          "relation": "directory.contains",
+          "declared_value": "frame_009.png",
+          "line": null,
+          "resource_type": null
+        }
+      ],
+      "detected_format": "png",
+      "features": {
+        "extension": ".png",
+        "head_hex": "89504e470d0a1a0a0000000d4948445200000a000000064008020000003ace8c",
+        "sample_bytes": 65536,
+        "extension_mime": "image/png",
+        "method": "signature"
+      },
+      "duplicate_of": null,
+      "http": null
+    }
+  ]
+}

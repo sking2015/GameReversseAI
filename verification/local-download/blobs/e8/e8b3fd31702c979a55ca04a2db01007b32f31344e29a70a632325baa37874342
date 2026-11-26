@@ -1,0 +1,13 @@
+<!doctype html>
+<html>
+<head>
+  <script src="assets/app.js"></script>
+  <link rel="stylesheet" href="assets/theme.css">
+  <link rel="preload" as="font" href="assets/type.woff2">
+</head>
+<body>
+  <img src="assets/pixel.png" srcset="assets/mirror.png 2x">
+  <img src="assets/redirect.png">
+  <a href="assets/unknown" download>Unknown binary</a>
+</body>
+</html>

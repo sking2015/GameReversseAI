@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-26T09:01:38.576257+00:00",
+  "source": "page.html",
+  "operation": "inspect",
+  "output_root": "D:\\WorkProject\\GameReversseAI\\verification\\page-html",
+  "documents": [
+    {
+      "source": "page.html",
+      "status": "analyzed",
+      "base_url": "file:///D:/WorkProject/GameReversseAI/page.html",
+      "local_path": "blobs/70/70d1e50809743dd69d95fb253038a4ac34bd6ea59f461f2db63ed7314e28c4f3",
+      "size_bytes": 3387,
+      "sha256": "70d1e50809743dd69d95fb253038a4ac34bd6ea59f461f2db63ed7314e28c4f3"
+    }
+  ],
+  "issues": [],
+  "resources": [
+    {
+      "id": "72ada51d2d8229827896d6c41f686ed5bf8e3c382560d8f87b1d3785f155d442",
+      "url": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/HgWx6MbSdLY4SmTEcMzYPU1bJHiuow1ZOuARCehN.png",
+      "resource_type": "image",
+      "domain": "wbgame.jlfafafa3.com",
+      "local_path": null,
+      "size_bytes": null,
+      "sha256": null,
+      "status": "discovered",
+      "reason": null,
+      "references": [
+        {
+          "source": "page.html",
+          "relation": "meta.content[og:image]",
+          "declared_value": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/HgWx6MbSdLY4SmTEcMzYPU1bJHiuow1ZOuARCehN.png",
+          "line": 32,
+          "resource_type": "image"
+        }
+      ],
+      "detected_format": null,
+      "features": {},
+      "duplicate_of": null,
+      "http": null
+    },
+    {
+      "id": "b7060cdf5e2cd9bc3d866d21d1498bb589ac35100111445929adebf80d362ceb",
+      "url": "https://wbgame.jlfafafa3.com/official-website/jili/build/assets/jili-icon-B4-Q9eai.png",
+      "resource_type": "image",
+      "domain": "wbgame.jlfafafa3.com",
+      "local_path": null,
+      "size_bytes": null,
+      "sha256": null,
+      "status": "discovered",
+      "reason": null,
+      "references": [
+        {
+          "source": "page.html",
+          "relation": "link.href[icon]",
+          "declared_value": "https://wbgame.jlfafafa3.com/official-website/jili/build/assets/jili-icon-B4-Q9eai.png",
+          "line": 35,
+          "resource_type": "image"
+        }
+      ],
+      "detected_format": null,
+      "features": {},
+      "duplicate_of": null,
+      "http": null
+    },
+    {
+      "id": "0f7c5f036bc728797ba4e654abcfd9d5f48fd735ab3a25ec76dc5aa9de60c1f4",
+      "url": "https://wbgame.jlfafafa3.com/official-website/jili/build/assets/index-C4zjjFeZ.js",
+      "resource_type": "javascript",
+      "domain": "wbgame.jlfafafa3.com",
+      "local_path": null,
+      "size_bytes": null,
+      "sha256": null,
+      "status": "discovered",
+      "reason": null,
+      "references": [
+        {
+          "source": "page.html",
+          "relation": "script.src",
+          "declared_value": "https://wbgame.jlfafafa3.com/official-website/jili/build/assets/index-C4zjjFeZ.js",
+          "line": 36,
+          "resource_type": "javascript"
+        }
+      ],
+      "detected_format": null,
+      "features": {},
+      "duplicate_of": null,
+      "http": null
+    },
+    {
+      "id": "b643da200ed85ad8750300c8b082d3c9eff64a1936988d06cb5d0d87feafec13",
+      "url": "https://wbgame.jlfafafa3.com/official-website/jili/build/assets/index-Uq7BMqKe.css",
+      "resource_type": "css",
+      "domain": "wbgame.jlfafafa3.com",
+      "local_path": null,
+      "size_bytes": null,
+      "sha256": null,
+      "status": "discovered",
+      "reason": null,
+      "references": [
+        {
+          "source": "page.html",
+          "relation": "link.href[stylesheet]",
+          "declared_value": "https://wbgame.jlfafafa3.com/official-website/jili/build/assets/index-Uq7BMqKe.css",
+          "line": 37,
+          "resource_type": "css"
+        }
+      ],
+      "detected_format": null,
+      "features": {},
+      "duplicate_of": null,
+      "http": null
+    }
+  ]
+}

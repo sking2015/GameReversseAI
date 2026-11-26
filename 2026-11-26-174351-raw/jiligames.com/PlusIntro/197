@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- 對照舊站 resources/views/player/jili/head.blade.php(og 三項固定值 + title)。
+         2026-11-12 起每頁的 title、description、og、canonical、hreflang 由前端 nginx 以 SSI 向 backend
+         /api/site/meta 取得後放在下面 include 的位置(見 nginx.conf、jili-backend service/pagemeta.go);
+         block 內是取不到時的預設值(SSI stub),本機 vite dev 沒有 SSI,直接顯示這組預設值。
+         站內換頁時 canonical / hreflang 由 src/site/seo.ts 更新。 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta http-equiv="imagetoolbar" content="no" />
+    
+    <title>Color Game | JILI Games</title>
+<meta name="description" content="This is a colorful dice game with very simple and fun gameplay. If the rolling result of the dice is the winning color, you win immediately. The three green di…" />
+<link rel="canonical" href="https://jiligames.com/PlusIntro/197?showGame=false" />
+<link rel="alternate" hreflang="en-US" href="https://jiligames.com/PlusIntro/197?showGame=false" />
+<link rel="alternate" hreflang="zh-CN" href="https://jiligames.com/zh-CN/PlusIntro/197?showGame=false" />
+<link rel="alternate" hreflang="th-TH" href="https://jiligames.com/th-TH/PlusIntro/197?showGame=false" />
+<link rel="alternate" hreflang="id-ID" href="https://jiligames.com/id-ID/PlusIntro/197?showGame=false" />
+<link rel="alternate" hreflang="vi-VN" href="https://jiligames.com/vi-VN/PlusIntro/197?showGame=false" />
+<link rel="alternate" hreflang="my-MM" href="https://jiligames.com/my-MM/PlusIntro/197?showGame=false" />
+<link rel="alternate" hreflang="ja-JP" href="https://jiligames.com/ja-JP/PlusIntro/197?showGame=false" />
+<link rel="alternate" hreflang="pt-BR" href="https://jiligames.com/pt-BR/PlusIntro/197?showGame=false" />
+<link rel="alternate" hreflang="es-AR" href="https://jiligames.com/es-AR/PlusIntro/197?showGame=false" />
+<link rel="alternate" hreflang="ko-KR" href="https://jiligames.com/ko-KR/PlusIntro/197?showGame=false" />
+<link rel="alternate" hreflang="x-default" href="https://jiligames.com/PlusIntro/197?showGame=false" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="JILI Games" />
+<meta property="og:url" content="https://jiligames.com/PlusIntro/197?showGame=false" />
+<meta property="og:title" content="Color Game | JILI Games" />
+<meta property="og:description" content="This is a colorful dice game with very simple and fun gameplay. If the rolling result of the dice is the winning color, you win immediately. The three green di…" />
+<meta property="og:image" content="https://wbgame.jlfafafa3.com/official-website/jili/img/games/HgWx6MbSdLY4SmTEcMzYPU1bJHiuow1ZOuARCehN.png" />
+<meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href="https://wbgame.jlfafafa3.com/official-website/jili/build/assets/jili-icon-B4-Q9eai.png" type="image/x-icon" />
+    <script type="module" crossorigin src="https://wbgame.jlfafafa3.com/official-website/jili/build/assets/index-C4zjjFeZ.js"></script>
+    <link rel="stylesheet" crossorigin href="https://wbgame.jlfafafa3.com/official-website/jili/build/assets/index-Uq7BMqKe.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

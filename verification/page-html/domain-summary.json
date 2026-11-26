@@ -1,0 +1,24 @@
+{
+  "total": 4,
+  "types": {
+    "image": 2,
+    "javascript": 1,
+    "css": 1
+  },
+  "statuses": {
+    "discovered": 4
+  },
+  "domains": {
+    "wbgame.jlfafafa3.com": {
+      "total": 4,
+      "types": {
+        "image": 2,
+        "javascript": 1,
+        "css": 1
+      },
+      "statuses": {
+        "discovered": 4
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "sha256": "02ed3c6c462e2320014c77f32ba471e6c1db29829ed3efe0ffdf59cd17050dcb",
+  "size_bytes": 68,
+  "http": {
+    "requested_url": "http://127.0.0.1:49680/site/assets/pixel.png",
+    "final_url": "http://127.0.0.1:49680/site/assets/pixel.png",
+    "status_code": 200,
+    "headers": {
+      "server": [
+        "BaseHTTP/0.6 Python/3.10.11"
+      ],
+      "date": [
+        "Thu, 26 Nov 2026 09:01:35 GMT"
+      ],
+      "content-type": [
+        "image/png"
+      ],
+      "content-length": [
+        "68"
+      ]
+    },
+    "content_type": "image/png",
+    "content_length": 68,
+    "redirects": [],
+    "elapsed_ms": 94.0,
+    "error": null,
+    "blocked": false
+  }
+}

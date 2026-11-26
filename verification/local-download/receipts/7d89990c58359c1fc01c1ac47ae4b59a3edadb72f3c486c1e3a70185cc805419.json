@@ -1,0 +1,29 @@
+{
+  "sha256": "7d473ca05f561cd6727fac18509e038944bf6223b7be84bea82f9906541ce709",
+  "size_bytes": 12,
+  "http": {
+    "requested_url": "http://127.0.0.1:49680/site/assets/unknown",
+    "final_url": "http://127.0.0.1:49680/site/assets/unknown",
+    "status_code": 200,
+    "headers": {
+      "server": [
+        "BaseHTTP/0.6 Python/3.10.11"
+      ],
+      "date": [
+        "Thu, 26 Nov 2026 09:01:35 GMT"
+      ],
+      "content-type": [
+        "application/octet-stream"
+      ],
+      "content-length": [
+        "12"
+      ]
+    },
+    "content_type": "application/octet-stream",
+    "content_length": 12,
+    "redirects": [],
+    "elapsed_ms": 141.0,
+    "error": null,
+    "blocked": false
+  }
+}

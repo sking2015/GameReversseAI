@@ -1,0 +1,1 @@
+#submitMail.contact-sending{pointer-events:none;cursor:default;opacity:.6}#submitMail .contact-spinner{vertical-align:-.15em;border:2px solid;border-right-color:#0000;border-radius:50%;width:1em;height:1em;margin-right:.5em;animation:.75s linear infinite contact-spin;display:inline-block}@keyframes contact-spin{to{transform:rotate(360deg)}}
