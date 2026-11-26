@@ -35,6 +35,16 @@
 
 已完成本次采集的覆盖核对。完整素材库的原生文件覆盖率和未验证的恢复环节见 [M1.5 运行时侦察报告](M1_5_RUNTIME_REPORT.md)。
 
+## M2 Cocos 资源恢复
+
+- [x] 本地 HAR、Raw 与 ZIP 多批次导入，内容去重、来源追踪和覆盖率增量。
+- [x] 解析 Cocos 3.8 Bundle、版本、压缩 UUID 和跨包依赖，统计启动场景的静态覆盖率。
+- [x] 批量恢复原始图片、音频、SpriteFrame 与可配对的 Spine 资源。
+- [x] 输出 Scene、Prefab、CCON 动画结构及 Mesh、材质、粒子可行性报告。
+- [x] 使用 ColorGame 3.8.5 采集和自有项目的 Creator 3.8.8 Web 发布产物验收。
+
+[M2 验收结果和 CLI 说明](M2_RECOVERY_REPORT.md)
+
 - [README](README.md)
 - [架构设计](ARCHITECTURE.md)
 - [实际测试报告](TEST_REPORT.md)
