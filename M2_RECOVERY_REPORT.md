@@ -8,9 +8,11 @@ CocosAssetRecovery 已用 ColorGame 的两份 HAR 和一份 Raw Files 完成本�
 
 ```powershell
 python -m pip install -r requirements.txt
-python -m cocos_asset_recovery --raw 'capture-a=2026-11-26-174351-raw' --har 'capture-a=2026-11-26-174251.har' --har 'capture-b=2026-11-26-180245.har' --raw-host casino-wbgame.jiligames.com --har-host casino-wbgame.jiligames.com --primary-bundle game --recover-unindexed --out .\inspector-output\m2-recovery
+python -m cocos_asset_recovery --raw 'capture-a=2026-11-26-174351-raw' --har 'capture-a=2026-11-26-174251.har' --raw-host casino-wbgame.jiligames.com --har-host casino-wbgame.jiligames.com --primary-bundle game --recover-unindexed --out .\inspector-output\m2-recovery
 python -m pytest -q --basetemp .m1-pytest-m2
 ```
+
+HAR 从本地证据提供。以上命令使用与 Raw 同批的 HAR。下文两批数据的统计来自之前的验收，当时另传了 `--har 'capture-b=2026-11-26-180245.har'`。
 
 `--raw BATCH=目录` 和 `--har BATCH=文件` 均可重复。命令行上批次首次出现的顺序决定累计覆盖的比较次序。跨次运行时重传参与比较的批次，输出目录中的内容存储会复用已校验的 SHA256。`--raw-host` 用于以域名为顶层目录的捕获，直接分析本地发布目录时可省略。显式传入 `--recover-unindexed` 可从选定输入另存无法关联 Bundle 的媒体。
 
@@ -39,7 +41,7 @@ python -m pytest -q --basetemp .m1-pytest-m2
 | --- | --- |
 | 原始图片 | 29 张已关联 Bundle，15 张为未索引的 CDN 图片，共 44 张 |
 | 原始音频 | 33 个 MP3 按原字节保存，可回溯至 M1.5 已完整解码的文件 |
-| SpriteFrame | 493 个成功，其中 188 个为旋转图集区域。757 个缺少可定位的本地纹理 |
+| SpriteFrame | 493 个成功，其中 188 个为旋转图集区域。754 个缺少可定位的本地纹理，另有 3 个使用运行时 RenderTexture |
 | Spine | 输出 11 组，8 组包含骨骼、图集和纹理，3 组保留骨骼和图集且缺少 `PropCard.png` |
 
 SpriteFrame 分别保存原尺寸透明画布 PNG、裁剪 PNG 和属性 JSON。工具按 Cocos 的旋转规则恢复朝向，支持中心偏移与透明边距，并保留九宫格边距、枢轴和序列化属性。半像素偏移的画布放置使用确定性的舍入，属性文件保留精确偏移。旋转、原尺寸和透明像素已做逐像素测试。Spine 的图集页面按文件名和声明尺寸核对，动画播放尚待验证。[旋转帧样例](inspector-output/m2-recovery/library/sprite-frames/game/res/plist/main/MG_headicon_bg/spriteFrame--5235d2724534.png) · [Spine 骨骼样例](inspector-output/m2-recovery/library/spine/game/res/spine/Bet_Lock--d0c37cbe93d0/skeleton.skel) · [音频样例](inspector-output/m2-recovery/library/game/res/mp3/Light_Close--9007866f08ca.mp3) · [Cocos SpriteFrame 源码](https://raw.githubusercontent.com/cocos/cocos-engine/v3.8.5/cocos/2d/assets/sprite-frame.ts)

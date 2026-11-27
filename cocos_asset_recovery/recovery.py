@@ -105,6 +105,7 @@ class Recovery:
         self.links = defaultdict(list)
         self.records = []
         self.failures = []
+        self.runtime_textures = []
         self.feasibility = []
         self.verified = {}
         for edge in edges:
@@ -209,7 +210,17 @@ class Recovery:
         targets = [edge["to"] for edge in self.links[asset.id]]
         preferred = [edge["to"] for edge in self.links[asset.id]
                      if edge.get("property") in ("_textureSource", "_texture", "texture")]
-        source = self.image_for(preferred or targets)
+        selected = preferred or targets
+        candidates = set(selected)
+        if len(candidates) == 1:
+            texture = self.assets.get(next(iter(candidates)))
+            if texture and texture.kind == "cc.RenderTexture":
+                self.runtime_textures.append({
+                    "asset": asset.id, "texture": texture.id, "type": texture.kind,
+                    "frame_source": section_source(asset), "texture_source": section_source(texture),
+                })
+                return
+        source = self.image_for(selected)
         if source is None:
             raise ValueError("referenced native texture is missing")
         trimmed, canvas, placement = frame_images(self.texture(source), props)

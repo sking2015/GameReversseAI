@@ -1,0 +1,83 @@
+{
+  "name": "NodeTreeTest",
+  "canvasSize": [720, 620],
+  "root": {
+    "name": "SignalBoard",
+    "components": {
+      "UITransform": {"size": [640, 500]},
+      "FixtureUnsupported": {"note": "Verify that an unknown component does not suppress children."}
+    },
+    "children": [
+      {
+        "name": "Header",
+        "position": [0, 171, 0],
+        "components": {"UITransform": {"size": [560, 90], "anchor": [0.5, 0.58]}},
+        "children": [
+          {"name": "Title", "position": [0, 12, 0],
+           "components": {"UITransform": {"size": [540, 56]},
+                          "Label": {"text": "Signal Board", "fontSize": 40, "lineHeight": 48, "color": [240, 248, 255, 255]}}},
+          {"name": "Subtitle", "position": [0, -36, 0],
+           "components": {"UITransform": {"size": [510, 30]},
+                          "Label": {"text": "Three original geometry probes", "fontSize": 21, "lineHeight": 26, "color": [165, 195, 219, 255]}}}
+        ]
+      },
+      {
+        "name": "CardRow",
+        "position": [0, -15, 0],
+        "components": {"UITransform": {"size": [560, 218]}},
+        "children": [
+          {
+            "name": "OrbitCard",
+            "position": [-174, 12, 0],
+            "components": {"UITransform": {"size": [142, 172], "anchor": [0.4, 0.6]}},
+            "children": [
+              {"name": "OrbitImage", "position": [0, 28, 0], "rotation": [0, 0, -0.06975647, 0.99756405],
+               "components": {"UITransform": {"size": [126, 126]}, "Sprite": {"frame": "orbit"}}},
+              {"name": "OrbitTitle", "position": [0, -63, 0],
+               "components": {"UITransform": {"size": [146, 36]},
+                              "Label": {"text": "ORBIT", "fontSize": 22, "color": [94, 231, 218, 255]}}}
+            ]
+          },
+          {
+            "name": "CompassCard",
+            "position": [25, 22, 0],
+            "scale": [1.08, 1.08, 1],
+            "components": {"UITransform": {"size": [156, 180]}},
+            "children": [
+              {"name": "CompassImage", "position": [0, 31, 0],
+               "components": {"UITransform": {"size": [144, 138], "anchor": [0.47, 0.52]}, "Sprite": {"frame": "compass"}}},
+              {"name": "CompassTitle", "position": [0, -67, 0],
+               "components": {"UITransform": {"size": [160, 38]},
+                              "Label": {"text": "COMPASS", "fontSize": 22, "color": [255, 209, 138, 255]}}}
+            ]
+          },
+          {
+            "name": "PulseCard",
+            "position": [174, 15, 0],
+            "components": {"UITransform": {"size": [144, 174]}, "UIOpacity": {"opacity": 196}},
+            "children": [
+              {"name": "PulseImage", "position": [0, 28, 0], "rotation": [0, 0, 0.05233596, 0.99862953],
+               "scale": [0.96, 0.96, 1],
+               "components": {"UITransform": {"size": [128, 128]}, "Sprite": {"frame": "pulse"}}},
+              {"name": "PulseTitle", "position": [0, -62, 0],
+               "components": {"UITransform": {"size": [146, 36]},
+                              "Label": {"text": "PULSE", "fontSize": 22, "color": [251, 159, 189, 255]}}}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Footer",
+        "position": [0, -198, 0],
+        "components": {"UITransform": {"size": [560, 32]},
+                       "Label": {"text": "Fixture revision B", "fontSize": 17, "lineHeight": 24, "color": [146, 176, 204, 255]}}
+      },
+      {
+        "name": "InactiveProbe",
+        "active": false,
+        "position": [250, -90, 0],
+        "components": {"UITransform": {"size": [54, 48], "anchor": [0.2, 0.75]}, "Sprite": {"frame": "pulse"}}
+      }
+    ]
+  }
+}

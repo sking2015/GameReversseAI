@@ -1,0 +1,55 @@
+{
+  "ver": "1.0.6",
+  "importer": "bitmap-font",
+  "imported": true,
+  "uuid": "80f74329-b1b8-550f-b183-f58548ac7c4e",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {},
+  "userData": {
+    "_fntConfig": {
+      "commonHeight": 24,
+      "fontSize": 24,
+      "atlasName": "PixelLab.png",
+      "fontDefDictionary": {
+        "65": {
+          "rect": {
+            "x": 21,
+            "y": 0,
+            "width": 12,
+            "height": 20
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 16
+        },
+        "66": {
+          "rect": {
+            "x": 41,
+            "y": 0,
+            "width": 12,
+            "height": 20
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 16
+        },
+        "76": {
+          "rect": {
+            "x": 1,
+            "y": 0,
+            "width": 12,
+            "height": 20
+          },
+          "xOffset": 0,
+          "yOffset": 0,
+          "xAdvance": 16
+        }
+      },
+      "kerningDict": {}
+    },
+    "fontSize": 24,
+    "textureUuid": "43a377a8-c497-4f75-a445-391cb9613a5b"
+  }
+}

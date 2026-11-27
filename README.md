@@ -103,6 +103,42 @@ python -m web_resource_inspector import-har .\game.har --extract --allow-domain 
 
 HAR 导入全程离线。Base64 二进制按原字节保存，HAR 中提供的文本按 UTF-8 保存。覆盖范围取决于采集期间实际发生的请求及导出文件保留的正文。按需加载的关卡或画面需要出现在采集范围内，游戏资源包作为收到的文件保存。工具既不重放 HAR 请求，也不导出原始 HAR 或复制其请求头到报告中。
 
+## 从 M2 结构生成 Cocos 节点树
+
+NodeTreeBuilder 直接读取 CocosAssetRecovery 的 `structures/**/*.json`，根据输入生成 Scene 或 Prefab。两套生成器均接受 `assets` 字典和 `files` 数组。M2 资产 ID 用于匹配来源，目标文件路径相对于 `--resource-root` 指定的 `assets` 子目录。绑定前会检查 Creator 导入元数据中的主 UUID、子资产 UUID 和导入类型。
+
+```powershell
+$file = Get-ChildItem inspector-output/m36/recovery/structures -Recurse -Filter 'ReferencePanel--*.json'
+python -m cocos_project_generator.node_tree_builder --project projects/RecoveryTest --input $file.FullName --resources inspector-output/m36/maps/files-map.json --directory M36NodeTree --report inspector-output/m36/prefab-files.json
+python -m cocos_project_generator generate --source inspector-output/m36/recovery --project projects/RecoveryTest --namespace M36ProjectFinal --asset 'db://assets/Reference.scene' --asset ReferencePanel --resources inspector-output/m36/maps/assets-map.json --out inspector-output/m36/project-generator-final
+```
+
+已验证 Creator 3.8.5 → 3.8.8 和 3.8.8 → 3.8.8。源版本来自 M2 清单，目标版本来自工程 `package.json`。独立结构 JSON 可用 `--engine-version` 指定源版本。报告列出采用的默认值、尚未核验的属性、资源绑定和跳过组件的原始属性。位图字体可绑定已导入的 `.fnt` 及关联图集。绑定失败时，Label 保留文本并降级为系统字体。
+
+转换之前，可分别运行版本预检、映射规范化和位图字体审计。
+
+```powershell
+python -m cocos_project_generator.compatibility --help
+python -m cocos_project_generator.resource_mapping normalize --help
+python -m cocos_project_generator.resource_mapping bitmap-font --help
+```
+
+完整参数、输入格式、输出目录和实测状态见 [M3.6 独立入口](M3_PROJECT_RECOVERY_REPORT.md#独立入口与输入输出)。
+
+### 本地转换工作台
+
+在仓库根目录启动页面服务。
+
+```powershell
+python -m cocos_project_generator.web_ui
+```
+
+打开 `http://127.0.0.1:8765`，在左侧选择版本预检、资源映射或位图字体。页面调用现有 CLI，显示摘要和实际命令，并提供 JSON 下载。参数中的工程和输入文件路径相对于仓库根目录。资源前缀相对于工程的 `assets`，字体路径相对于资源前缀。页面预填的资源路径来自 RecoveryTest 样本，可替换为工作区内的其他项目和文件。
+
+服务仅监听本机。每次执行将文件保存到 `inspector-output/workbench/<任务ID>/`。端口占用时可传入 `--port 8766`，再打开终端显示的地址。按 Ctrl+C 停止。
+
+生成结果可以重复构建。Creator 改写了已生成文件时，`--replace-generated` 会先备份再更新。工程生成器把 M2 Prefab 放在以 UUID 区分的子目录，以便文件名与根节点名一致。旧目录可用新命名空间生成，或显式备份更新。自有样本的完整构建、回读与预览命令见 [M3.6 技术报告](M3_PROJECT_RECOVERY_REPORT.md#m36-通用转换器验收)。
+
 ## 测试与文档
 
 ```powershell

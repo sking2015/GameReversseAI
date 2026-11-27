@@ -125,6 +125,7 @@ def missing_report(catalog, edges, recovery):
         ],
         "unmatched_files": [row_file(file) for file in catalog.sources.inventory() if file not in claimed],
         "recovery_failures": recovery.failures,
+        "runtime_textures": recovery.runtime_textures,
         "parse_issues": [{"asset": asset.id, "issues": asset.issues}
                          for asset in catalog.assets.values() if asset.issues],
         "input_issues": catalog.sources.issues + catalog.issues,

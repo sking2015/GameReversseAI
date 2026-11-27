@@ -1,0 +1,14 @@
+{
+  "orbit": {
+    "path": "NodeTreeFixture/Textures/Orbit.png",
+    "uuid": "a2474ddc-8527-47a2-974f-9975da0a751e@f9941"
+  },
+  "compass": {
+    "path": "NodeTreeFixture/Textures/Compass.png",
+    "uuid": "ba43bdd0-0543-422d-b8b1-12a20fb8880d@f9941"
+  },
+  "pulse": {
+    "path": "NodeTreeFixture/Textures/Pulse.png",
+    "uuid": "1b2974bd-105f-469d-820f-31af68c750ad@f9941"
+  }
+}

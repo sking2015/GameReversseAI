@@ -3,3 +3,14 @@ __pycache__/
 .m1-pytest-*/
 .venv/
 inspector-output/
+*.har
+node_modules/
+
+# Local editor integrations, generator backups, and recovered evidence.
+projects/*/extensions/cocos-creator-mcp/
+projects/*/.cocos-project-generator/backups/
+projects/ColorGame/assets/M2RecoveredMedia/
+projects/ColorGame/assets/M2RecoveredMedia.meta
+projects/RecoveryTest/assets/M36Project/
+projects/RecoveryTest/assets/M36Project.meta
+projects/RecoveryTest/.cocos-project-generator/M36Project.json

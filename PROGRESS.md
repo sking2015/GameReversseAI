@@ -45,6 +45,35 @@
 
 [M2 验收结果和 CLI 说明](M2_RECOVERY_REPORT.md)
 
+## M3 编辑器工程验证
+
+ColorGame 工程验收尚未完成。下列完成项涵盖 ColorGame 静态分析、资产入库与 RecoveryTest 工具验收。
+
+- [x] 完成 ColorGame 的 UI、Scene、Stage 静态分析及六条跨 Bundle 重定向诊断。
+- [x] 在现有 RecoveryTest 创建原创 Creator 3.8.8 基准并发布为 Web Mobile。
+- [x] 实现独立 CocosProjectGenerator、UUID 映射、可重复生成及编辑冲突备份。
+- [x] 验证原创 Scene 和 Prefab 的编辑器导入与可编辑性、SpriteFrame 绑定、浏览器预览及 Web Mobile 构建。
+- [x] 保存截图、依赖、组件和未恢复引用报告。
+- [x] 通过 ColorGame 的 Creator MCP 导入 M2 已提取的媒体。594 个原始文件逐字节校验，AVIF 另有一份解码像素一致的 PNG 兼容副本。逐文件记录导入器、UUID 和 SpriteFrame 子资源。[导入报告](inspector-output/m3-colorgame-media/import-report.json)
+
+[M3 验收与 CLI 说明](M3_PROJECT_RECOVERY_REPORT.md)
+
+### M3.6 通用转换器
+
+- [x] 独立管理源引擎和目标编辑器版本，使用自有 3.8.5 Web Mobile 样本验证转换到 3.8.8。
+- [x] 两种资源映射格式在两套生成器中产生相同的资产哈希，并报告缺失、无效和歧义映射。
+- [x] 验证原创 BitmapFont、字体图集关联和缺失字体降级。
+- [x] 在 Creator 回读和 Chrome 预览中验证嵌套 Prefab、节点引用、禁用组件和节点顺序。
+
+| 状态 | 当前范围 |
+| --- | --- |
+| 已完成 | 独立版本预检、两种映射格式的规范化、BitmapFont 审计，以及两套转换器的自有 3.8.5 → 3.8.8 实测 |
+| 部分完成 | 缺失字体降级已验证生成结果，尚无对应浏览器截图。版本默认值按已核对的属性覆盖 |
+| 未完成 | 其他版本组合及未核对的属性、覆盖组合 |
+| 存在阻塞 | 当前验收无安装阻塞。无法确定源版本或使用未登记版本对时，CLI 会报错并停止转换 |
+
+[M3.6 实测证据和复现命令](M3_PROJECT_RECOVERY_REPORT.md#m36-通用转换器验收)
+
 - [README](README.md)
 - [架构设计](ARCHITECTURE.md)
 - [实际测试报告](TEST_REPORT.md)

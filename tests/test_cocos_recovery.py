@@ -4,17 +4,31 @@ from io import BytesIO
 import json
 from pathlib import Path
 import struct
+from types import SimpleNamespace
 import zipfile
 
 from PIL import Image
 import pytest
 
 from cocos_asset_recovery.__main__ import main
-from cocos_asset_recovery.recovery import frame_images
+from cocos_asset_recovery.recovery import Recovery, frame_images
 from cocos_asset_recovery.serialization import ccon
 
 
 BUILD_FIXTURE = Path(__file__).parent / "fixtures" / "cocos-web"
+
+
+def test_render_texture_is_reported_without_searching_for_native_image(tmp_path):
+    frame = SimpleNamespace(id="frame", document_file=None)
+    texture = SimpleNamespace(id="texture", kind="cc.RenderTexture", document_file=None)
+    catalog = SimpleNamespace(assets={"frame": frame, "texture": texture}, sources=None)
+    engine = Recovery(catalog, [{"from": "frame", "to": "texture", "property": "_textureSource"}], tmp_path)
+    engine.sprite(frame, {"rect": {}})
+    assert engine.failures == []
+    assert engine.runtime_textures == [{
+        "asset": "frame", "texture": "texture", "type": "cc.RenderTexture",
+        "frame_source": None, "texture_source": None,
+    }]
 
 
 def read(path):

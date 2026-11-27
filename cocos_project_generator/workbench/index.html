@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cocos 转换工作台</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-icon" aria-hidden="true">◈</span><div><strong>Cocos 工作台</strong><span>GameReverseAI</span></div></div>
+    <nav aria-label="诊断工具">
+      <button type="button" data-tool="compatibility" aria-current="page"><span aria-hidden="true">⇄</span>版本预检</button>
+      <button type="button" data-tool="normalize"><span aria-hidden="true">⊞</span>资源映射</button>
+      <button type="button" data-tool="bitmap-font"><span aria-hidden="true">Aa</span>位图字体</button>
+    </nav>
+    <div class="local"><i></i> 本地工作区</div>
+  </aside>
+  <main>
+    <header>
+      <div class="breadcrumb">转换诊断 <span>/</span> <span id="crumb">版本预检</span></div>
+      <h1 id="title">版本预检</h1>
+      <p id="description">比较源引擎与目标编辑器版本，检查当前转换策略是否覆盖这一组合。</p>
+    </header>
+    <div class="workspace">
+      <section class="card setup" aria-labelledby="settings-title">
+        <h2 id="settings-title">执行参数</h2>
+        <form id="tool-form">
+          <div id="fields"></div>
+          <div class="form-actions"><button class="primary" id="run" type="submit"><span aria-hidden="true">▶</span> <span id="run-label">执行预检</span></button><button type="button" class="secondary" id="reset">重置</button></div>
+        </form>
+      </section>
+      <section class="card result" aria-labelledby="result-title">
+        <div class="result-heading"><h2 id="result-title">执行结果</h2><span class="status" id="status" role="status">未执行</span></div>
+        <div id="result-body" aria-live="polite"></div>
+      </section>
+    </div>
+    <footer>报告保存在 <code>inspector-output/workbench/</code></footer>
+  </main>
+</body>
+</html>

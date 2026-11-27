@@ -1,0 +1,89 @@
+[
+  {
+    "__type__": "cc.Prefab",
+    "_name": "NestedBadge",
+    "data": {
+      "__id__": 1
+    },
+    "_spriteFrame": {
+      "__uuid__": "54cdca8e-0fd6-592d-b2e6-f3db46ce0899@f9941"
+    },
+    "persistent": false
+  },
+  {
+    "__type__": "cc.Node",
+    "_name": "NestedBadge",
+    "_components": [
+      {
+        "__id__": 2
+      },
+      {
+        "__id__": 3
+      }
+    ],
+    "_prefab": {
+      "__type__": "cc.PrefabInfo",
+      "fileId": "69zbjBthVFTpvrb0U3rkf5",
+      "instance": null,
+      "targetOverrides": null,
+      "nestedPrefabInstanceRoots": null,
+      "root": {
+        "__id__": 1
+      },
+      "asset": {
+        "__id__": 0
+      }
+    },
+    "_active": true,
+    "_lpos": {
+      "__type__": "cc.Vec3",
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "_lrot": {
+      "__type__": "cc.Quat",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+    },
+    "_lscale": {
+      "__type__": "cc.Vec3",
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "_children": [],
+    "_id": "45fde03e23f15e62a9a38f"
+  },
+  {
+    "__type__": "cc.UITransform",
+    "node": {
+      "__id__": 1
+    },
+    "__prefab": {
+      "__type__": "cc.CompPrefabInfo",
+      "fileId": "a3MCmnSyNHEaiGfs68Yjw3"
+    },
+    "_contentSize": {
+      "__type__": "cc.Size",
+      "width": 96,
+      "height": 96
+    }
+  },
+  {
+    "__type__": "cc.Sprite",
+    "_sizeMode": 0,
+    "node": {
+      "__id__": 1
+    },
+    "__prefab": {
+      "__type__": "cc.CompPrefabInfo",
+      "fileId": "39CF6qHOdBl7QF3ZlwHQkX"
+    },
+    "_spriteFrame": {
+      "__uuid__": "54cdca8e-0fd6-592d-b2e6-f3db46ce0899@f9941"
+    }
+  }
+]
